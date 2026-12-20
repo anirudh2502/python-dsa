@@ -1,4 +1,4 @@
-For a college fresher preparing for DSA (Data Structures and Algorithms) interviews, I would recommend developing a problem-solving mental framework rather than simply memorising algorithms or solving hundreds of LeetCode questions.
+Preparing for DSA (Data Structures and Algorithms) interviews, following problem-solving mental framework would be helpful rather than simply memorising algorithms or solving hundreds of LeetCode questions.
 
 The particular skill you are referring to is:
 
